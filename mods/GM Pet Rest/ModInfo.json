@@ -1,0 +1,11 @@
+{
+    "id": "pfadfinder.gm_pet_rest",
+    "name": "GM Pet Rest",
+    "description": "Hauling pets rest less: after each delivery 25% chance (1 in 4) of a 30 game minute rest, for all animals that can haul (donkey, dog, cow, goat, deer, wolf, bear). Vanilla: 80-100% chance, 0.5-6 hours.",
+    "author": "Pfadfinder",
+    "modVersion": "0.1",
+    "gameVersion": "1.2.24",
+    "tags": [
+        "General"
+    ]
+}

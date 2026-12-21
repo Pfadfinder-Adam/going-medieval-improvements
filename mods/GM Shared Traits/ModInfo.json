@@ -1,0 +1,11 @@
+{
+    "id": "pfadfinder.gm_shared_traits",
+    "name": "GM Shared Traits",
+    "description": "Backstory and Background become one shared pool: any of them fits either slot. Needs the GM Tweaks plugin (it stops the same trait in both slots). Saves made with crossed traits need this mod.",
+    "author": "Pfadfinder",
+    "modVersion": "0.1",
+    "gameVersion": "1.2.24",
+    "tags": [
+        "General"
+    ]
+}

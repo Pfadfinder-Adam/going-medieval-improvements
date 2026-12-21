@@ -1,0 +1,23 @@
+{
+	"repository": [
+		{
+			"id": "map_size_huge",
+			"locKeys": [
+				{
+				  "languageName": "English",
+				  "name": "Huge",
+				  "info": "Huge map (317 x 317), one centre cell."
+				}
+			],
+			"width": 317,
+			"height": 16,
+			"length": 317,
+			"blockHeight": 3,
+			"plantSpawnRateMultiplier": 1.7,
+			"raidDelayBeforeAttack": 15,
+			"raidDontEngageCombatDuration": 420,
+			"shownInRelease": true,
+			"idlePointsCountPerAnimal": 50
+		}
+	]
+}

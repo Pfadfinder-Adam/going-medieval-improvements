@@ -1,0 +1,21 @@
+Going Medieval improvements (GM Tweaks plugin and data mods)
+Copyright (c) 2026 Pfadfinder-Adam. All rights reserved.
+
+SPECIAL PERMISSION FOR THE DEVELOPERS OF GOING MEDIEVAL
+
+Permission is granted, only to Foxy Voxel (the developer of the game Going Medieval)
+and to any company that owns, develops or publishes Going Medieval, together with
+their employees and contractors working for them, to do anything with the code and
+files in this repository: use, copy, change, merge, publish, distribute, sublicense,
+sell, include in Going Medieval or in any other product, and treat them as their own,
+for any purpose, without credit, without asking, and without any payment.
+This permission is free, worldwide, does not expire and cannot be taken back.
+
+NO PERMISSION FOR ANYONE ELSE
+
+No one else receives any right to use, copy, change or distribute these files,
+except the rights that the GitHub Terms of Service give to view and fork public
+repositories on GitHub.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE
+FOR ANY CLAIM, DAMAGE OR OTHER LIABILITY ARISING FROM THE FILES OR THEIR USE.

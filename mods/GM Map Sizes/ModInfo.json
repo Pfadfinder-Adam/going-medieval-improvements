@@ -1,0 +1,11 @@
+{
+    "id": "pfadfinder.gm_map_sizes",
+    "name": "GM Map Sizes",
+    "description": "One new map size: Huge (317 x 317), odd, so the map has one centre cell. Needs the GM Tweaks plugin (BepInEx) for memory of big maps.",
+    "author": "Pfadfinder",
+    "modVersion": "0.1",
+    "gameVersion": "1.2.24",
+    "tags": [
+        "General"
+    ]
+}

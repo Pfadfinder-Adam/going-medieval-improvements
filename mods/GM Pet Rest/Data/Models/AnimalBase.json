@@ -1,0 +1,60 @@
+{
+  "repository": [
+    {
+      "id": "deer",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "wolf",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "cow",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "goat",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "donkey",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "dog",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    {
+      "id": "bear",
+      "fireHaulEndEffectorChance": 0.25,
+      "haulEndEffectorDuration": {
+        "min": 0.5,
+        "max": 0.5
+      }
+    }
+  ]
+}

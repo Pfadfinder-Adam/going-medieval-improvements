@@ -1,0 +1,2105 @@
+{
+ "repository": [
+  {
+   "id": "ExampleBackgroundOld",
+   "hideInGame": true,
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "Name [Male Old Background/Female Old Background] Example",
+     "info": "This is an example Old Background for modding. use a text key or direct text and i will be shown in the game as text. add different languages by adding language 2,3,4 etc. See Language enum txt for more info. use <name> in the text to replace it with the settlers name. use [M/F] for different text for male or female settlers. Old backgrounds and Recent Backgrounds are combined to give one background to the settler."
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    },
+    {
+     "key": "Intelectual",
+     "value": 3
+    }
+   ],
+   "devCharacteristicType": "If a Background old is set to be some of these types that means only settlers with this type can have this background. Like the nun background can only be given to female settlers. Male = 1,Female = 2,UnderWeight = 3,OptimalWeight = 4,OverWeight = 5,ShortHeight = 6,  NormalHeight = 7, TallHeight = 8",
+   "ignoreCharacteristicType": [
+    1
+   ],
+   "devCharacteristicType2": "similar to characteristics type here you can set what type the background should ignore",
+   "addCharacteristicTypeToIgnore": [
+    4
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 16
+  },
+  {
+   "id": "Farmer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Farmer",
+     "info": "bg_old_info_Farmer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    },
+    {
+     "key": "Intelectual",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 22,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Swineherd",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Swineherd",
+     "info": "bg_old_info_Swineherd"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 17,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Marshal",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Marshal",
+     "info": "bg_old_info_Marshal"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 12
+    },
+    {
+     "key": "Medicine",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": 0,
+   "creationPointCost": 23,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 4
+    },
+    {
+     "key": "AnimalPreference",
+     "value": 4
+    },
+    {
+     "key": "TradingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Cottar",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Cottar",
+     "info": "bg_old_info_Cottar"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Botanical",
+     "value": 12
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 18,
+   "goalPreferences": [
+    {
+     "key": "AnimalPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Gardener",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Gardener",
+     "info": "bg_old_info_Gardener"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Botanical",
+     "value": 12
+    },
+    {
+     "key": "Culinary",
+     "value": 5
+    },
+    {
+     "key": "Medicine",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.25,
+   "creationPointCost": 24,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 4
+    },
+    {
+     "key": "CookingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Reeve",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Reeve",
+     "info": "bg_old_info_Reeve"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Botanical",
+     "value": 12
+    },
+    {
+     "key": "Smithing",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": 0.2,
+   "creationPointCost": 20,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 4
+    },
+    {
+     "key": "SmithingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Herbalist",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Herbalist",
+     "info": "bg_old_info_Herbalist"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Botanical",
+     "value": 12
+    },
+    {
+     "key": "Intelectual",
+     "value": 5
+    },
+    {
+     "key": "Smithing",
+     "value": -3
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 14,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 4
+    },
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    },
+    {
+     "key": "SmithingPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Roofer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Roofer",
+     "info": "bg_old_info_Roofer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Carpentry",
+     "value": 12
+    },
+    {
+     "key": "Construction",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 27,
+   "goalPreferences": [
+    {
+     "key": "WoodWorkPreference",
+     "value": 4
+    },
+    {
+     "key": "ConstructionPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Bowyer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Bowyer",
+     "info": "bg_old_info_Bowyer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Carpentry",
+     "value": 10
+    },
+    {
+     "key": "Marksman",
+     "value": 10
+    },
+    {
+     "key": "Construction",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.2,
+   "creationPointCost": 30,
+   "goalPreferences": [
+    {
+     "key": "WoodWorkPreference",
+     "value": 5
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Carpenter",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Carpenter",
+     "info": "bg_old_info_Carpenter"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Carpentry",
+     "value": 12
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.15,
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "WoodWorkPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Wheelwright",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Wheelwright",
+     "info": "bg_old_info_Wheelwright"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Carpentry",
+     "value": 12
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 13,
+   "goalPreferences": [
+    {
+     "key": "WoodWorkPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Builder",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Builder",
+     "info": "bg_old_info_Builder"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Construction",
+     "value": 12
+    },
+    {
+     "key": "Carpentry",
+     "value": 5
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 22,
+   "goalPreferences": [
+    {
+     "key": "ConstructionPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "BrickMaker",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_BrickMaker",
+     "info": "bg_old_info_BrickMaker"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Construction",
+     "value": 12
+    },
+    {
+     "key": "Mining",
+     "value": 10
+    },
+    {
+     "key": "Botanical",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 29,
+   "goalPreferences": [
+    {
+     "key": "CraftingPreference",
+     "value": 5
+    },
+    {
+     "key": "MiningPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Shipwright",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Shipwright",
+     "info": "bg_old_info_Shipwright"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Construction",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 14
+  },
+  {
+   "id": "Innkeep",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Innkeep",
+     "info": "bg_old_info_Innkeep"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Culinary",
+     "value": 12
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    },
+    {
+     "key": "Melee",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.1,
+   "creationPointCost": 17,
+   "goalPreferences": [
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Butcher",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Butcher",
+     "info": "bg_old_info_Butcher"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Culinary",
+     "value": 12
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": 0.25,
+   "creationPointCost": 21,
+   "goalPreferences": [
+    {
+     "key": "CookingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Chef",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Chef",
+     "info": "bg_old_info_Chef"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Culinary",
+     "value": 15
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 26,
+   "goalPreferences": [
+    {
+     "key": "CookingPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Brewster",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Brewster",
+     "info": "bg_old_info_Brewster"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Culinary",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 18
+  },
+  {
+   "id": "Architect",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Architect",
+     "info": "bg_old_info_Architect"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 12
+    },
+    {
+     "key": "Construction",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 24,
+   "goalPreferences": [
+    {
+     "key": "ConstructionPreference",
+     "value": 4
+    },
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "MasterBuilder",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_MasterBuilder",
+     "info": "bg_old_info_MasterBuilder"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Art",
+     "value": 12
+    },
+    {
+     "key": "Carpentry",
+     "value": 5
+    },
+    {
+     "key": "Construction",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": 0,
+   "creationPointCost": 27,
+   "goalPreferences": [
+    {
+     "key": "ConstructionPreference",
+     "value": 5
+    },
+    {
+     "key": "ArtPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Engineer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Engineer",
+     "info": "bg_old_info_Engineer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    },
+    {
+     "key": "Marksman",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 25,
+   "goalPreferences": [
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Scribe",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Scribe",
+     "info": "bg_old_info_Scribe"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 12
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    },
+    {
+     "key": "Art",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.05,
+   "creationPointCost": 23,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 5
+    },
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Monk",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Monk",
+     "info": "bg_old_info_Monk"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    },
+    {
+     "key": "Medicine",
+     "value": 5
+    }
+   ],
+   "ignoreCharacteristicType": [
+    1
+   ],
+   "religiousAlignment": 0.1,
+   "creationPointCost": 21,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Hunter",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Hunter",
+     "info": "bg_old_info_Hunter"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Marksman",
+     "value": 12
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 24,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Archer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Archer",
+     "info": "bg_old_info_Archer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Marksman",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 17,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Recruit",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Recruit",
+     "info": "bg_old_info_Recruit"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Marksman",
+     "value": 12
+    },
+    {
+     "key": "Tailoring",
+     "value": 5
+    },
+    {
+     "key": "Smithing",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 21,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    },
+    {
+     "key": "PhysicalLaborPreference",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "id": "Healer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Healer",
+     "info": "bg_old_info_Healer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 12
+    },
+    {
+     "key": "Intelectual",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "TendingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "FieldDoctor",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_FieldDoctor",
+     "info": "bg_old_info_FieldDoctor"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": 0.2,
+   "creationPointCost": 21,
+   "goalPreferences": [
+    {
+     "key": "TendingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Nun",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Nun",
+     "info": "bg_old_info_Nun"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 12
+    },
+    {
+     "key": "Tailoring",
+     "value": 10
+    }
+   ],
+   "ignoreCharacteristicType": [
+    2
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 21,
+   "goalPreferences": [
+    {
+     "key": "TailoringPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Knight",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Knight",
+     "info": "bg_old_info_Knight"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 12
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    },
+    {
+     "key": "Botanical",
+     "value": 3
+    },
+    {
+     "key": "Medicine",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 23,
+   "goalPreferences": [
+    {
+     "key": "MeleeCombatPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Soldier",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Soldier",
+     "info": "bg_old_info_Soldier"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 12
+    },
+    {
+     "key": "Marksman",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 20,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "ArmyCook",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_ArmyCook",
+     "info": "bg_old_info_ArmyCook"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 12
+    },
+    {
+     "key": "Culinary",
+     "value": 10
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.1,
+   "creationPointCost": 26,
+   "goalPreferences": [
+    {
+     "key": "CookingPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Mercenary",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Mercenary",
+     "info": "bg_old_info_Mercenary"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 12
+    },
+    {
+     "key": "Mining",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.25,
+   "creationPointCost": 18
+  },
+  {
+   "id": "Farrier",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Farrier",
+     "info": "bg_old_info_Farrier"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 12
+    },
+    {
+     "key": "AnimalHandling",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.25,
+   "creationPointCost": 12
+  },
+  {
+   "id": "Lorimer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Lorimer",
+     "info": "bg_old_info_Lorimer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 15
+    }
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "SmithingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Blacksmith",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Blacksmith",
+     "info": "bg_old_info_Blacksmith"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    },
+    {
+     "key": "Mining",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 22,
+   "goalPreferences": [
+    {
+     "key": "SmithingPreference",
+     "value": 4
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Armourer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Armourer",
+     "info": "bg_old_info_Armourer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 12
+    },
+    {
+     "key": "Carpentry",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": 0,
+   "creationPointCost": 20,
+   "goalPreferences": [
+    {
+     "key": "SmithingPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Arrowsmith",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Arrowsmith",
+     "info": "bg_old_info_Arrowsmith"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 12
+    },
+    {
+     "key": "Carpentry",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 6,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 2
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Barber",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Barber",
+     "info": "bg_old_info_Barber"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 12
+    },
+    {
+     "key": "Medicine",
+     "value": 10
+    }
+   ],
+   "religiousAlignment": -0.05,
+   "creationPointCost": 27,
+   "goalPreferences": [
+    {
+     "key": "TendingPreference",
+     "value": 4
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Courtesan",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Courtesan",
+     "info": "bg_old_info_Courtesan"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 12
+    },
+    {
+     "key": "Art",
+     "value": 10
+    },
+    {
+     "key": "Melee",
+     "value": -5
+    },
+    {
+     "key": "Marksman",
+     "value": -5
+    }
+   ],
+   "religiousAlignment": 0.1,
+   "creationPointCost": 7,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 5
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 1
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "Alchemist",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Alchemist",
+     "info": "bg_old_info_Alchemist"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 10
+    },
+    {
+     "key": "Intelectual",
+     "value": 10
+    },
+    {
+     "key": "Botanical",
+     "value": 3
+    },
+    {
+     "key": "Medicine",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.15,
+   "creationPointCost": 24,
+   "goalPreferences": [
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Peddler",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Peddler",
+     "info": "bg_old_info_Peddler"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 12
+    },
+    {
+     "key": "Smithing",
+     "value": 10
+    },
+    {
+     "key": "Mining",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 28,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Tanner",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Tanner",
+     "info": "bg_old_info_Tanner"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Tailoring",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0,
+   "creationPointCost": 18,
+   "goalPreferences": [
+    {
+     "key": "TailoringPreference",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "Cordwainer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Cordwainer",
+     "info": "bg_old_info_Cordwainer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Tailoring",
+     "value": 10
+    },
+    {
+     "key": "Construction",
+     "value": 5
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 16
+  },
+  {
+   "id": "Armorer",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Armorer",
+     "info": "bg_old_info_Armorer"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Tailoring",
+     "value": 12
+    },
+    {
+     "key": "Marksman",
+     "value": 5
+    },
+    {
+     "key": "Melee",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.05,
+   "creationPointCost": 22,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Cobbler",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Cobbler",
+     "info": "bg_old_info_Cobbler"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Tailoring",
+     "value": 15
+    }
+   ],
+   "religiousAlignment": 0.1,
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "TailoringPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Miner",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Miner",
+     "info": "bg_old_info_Miner"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Mining",
+     "value": 12
+    },
+    {
+     "key": "Construction",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 18,
+   "goalPreferences": [
+    {
+     "key": "ArtPreference",
+     "value": 4
+    },
+    {
+     "key": "MiningPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Franklin",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Franklin",
+     "info": "bg_old_info_Franklin"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Mining",
+     "value": 12
+    },
+    {
+     "key": "Botanical",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 14
+  },
+  {
+   "id": "Carter",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Carter",
+     "info": "bg_old_info_Carter"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Mining",
+     "value": 10
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    }
+   ],
+   "religiousAlignment": -0.2,
+   "creationPointCost": 12
+  },
+  {
+   "id": "GraveDigger",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_GraveDigger",
+     "info": "bg_old_info_GraveDigger"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Mining",
+     "value": 12
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    },
+    {
+     "key": "Speechcraft",
+     "value": -3
+    }
+   ],
+   "religiousAlignment": -0.1,
+   "creationPointCost": 14,
+   "goalPreferences": [
+    {
+     "key": "MeleeCombatPreference",
+     "value": 5
+    },
+    {
+     "key": "TradingPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Berner",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Berner",
+     "info": "bg_old_info_Berner"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 15
+    },
+    {
+     "key": "Melee",
+     "value": 5
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    }
+   ],
+   "religiousAlignment": 0.2,
+   "creationPointCost": 18
+  },
+  {
+   "id": "Wright",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_Wright",
+     "info": "bg_old_info_Wright"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Construction",
+     "value": 5
+    },
+    {
+     "key": "Botanical",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "ConstructionPreference",
+     "value": 5
+    },
+    {
+     "key": "FirefightPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Turnkey",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_turnkey",
+     "info": "bg_old_info_turnkey"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 5
+    },
+    {
+     "key": "Construction",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "GaolerPreference",
+     "value": 5
+    },
+    {
+     "key": "PhysicalLaborPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Netmaker",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_netmaker",
+     "info": "bg_old_info_netmaker"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 5
+    },
+    {
+     "key": "Tailoring",
+     "value": 5
+    }
+   ],
+   "creationPointCost": 17,
+   "goalPreferences": [
+    {
+     "key": "FishingPreference",
+     "value": 5
+    },
+    {
+     "key": "TailoringPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Recuperant",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_recuperant",
+     "info": "bg_old_info_recuperant"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 5
+    },
+    {
+     "key": "Mining",
+     "value": -3
+    }
+   ],
+   "creationPointCost": 8,
+   "goalPreferences": [
+    {
+     "key": "ConvalescePreference",
+     "value": 5
+    },
+    {
+     "key": "MiningPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Squire",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_squire",
+     "info": "bg_old_info_squire"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 10
+    },
+    {
+     "key": "Construction",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 19,
+   "goalPreferences": [
+    {
+     "key": "TrainingPreference",
+     "value": 5
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "FenScout",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_fen_scout",
+     "info": "bg_old_info_fen_scout"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Botanical",
+     "value": 5
+    },
+    {
+     "key": "Marksman",
+     "value": 5
+    }
+   ],
+   "creationPointCost": 14,
+   "goalPreferences": [
+    {
+     "key": "PlantsPreference",
+     "value": 4
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "NitreMiner",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_nitre_miner",
+     "info": "bg_old_info_nitre_miner"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Smithing",
+     "value": 5
+    },
+    {
+     "key": "Construction",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "FirefightPreference",
+     "value": 5
+    },
+    {
+     "key": "ConstructionPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Quacksalver",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_quacksalver",
+     "info": "bg_old_info_quacksalver"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 5
+    },
+    {
+     "key": "Speechcraft",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 12,
+   "goalPreferences": [
+    {
+     "key": "TendingPreference",
+     "value": 4
+    },
+    {
+     "key": "TradingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Brawler",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_brawler",
+     "info": "bg_old_info_brawler"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Melee",
+     "value": 5
+    },
+    {
+     "key": "Culinary",
+     "value": -3
+    }
+   ],
+   "creationPointCost": 11,
+   "goalPreferences": [
+    {
+     "key": "TrainingPreference",
+     "value": 5
+    },
+    {
+     "key": "MeleeCombatPreference",
+     "value": 5
+    },
+    {
+     "key": "CookingPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Infirmarian",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_infirmarian",
+     "info": "bg_old_info_infirmarian"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Medicine",
+     "value": 15
+    },
+    {
+     "key": "Art",
+     "value": 10
+    }
+   ],
+   "creationPointCost": 23,
+   "goalPreferences": [
+    {
+     "key": "PhysicalLaborPreference",
+     "value": 5
+    },
+    {
+     "key": "FirefightPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Quartermaster",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_quartermaster",
+     "info": "bg_old_info_quartermaster"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Tailoring",
+     "value": 5
+    }
+   ],
+   "creationPointCost": 7,
+   "goalPreferences": [
+    {
+     "key": "TradingPreference",
+     "value": 4
+    },
+    {
+     "key": "GaolerPreference",
+     "value": 4
+    },
+    {
+     "key": "RangedCombatPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Delver",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_delver",
+     "info": "bg_old_info_delver"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Mining",
+     "value": 10
+    }
+   ],
+   "creationPointCost": 2,
+   "goalPreferences": [
+    {
+     "key": "TrainingPreference",
+     "value": 2
+    },
+    {
+     "key": "ConstructionPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Marksage",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_marksage",
+     "info": "bg_old_info_marksage"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 12
+    }
+   ],
+   "creationPointCost": 10,
+   "goalPreferences": [
+    {
+     "key": "RangedCombatPreference",
+     "value": 5
+    },
+    {
+     "key": "PhysicalLaborPreference",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "Hermit",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_hermit",
+     "info": "bg_old_info_hermit"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Speechcraft",
+     "value": 10
+    },
+    {
+     "key": "Intelectual",
+     "value": 3
+    }
+   ],
+   "creationPointCost": 22,
+   "goalPreferences": [
+    {
+     "key": "PriestPreference",
+     "value": 5
+    },
+    {
+     "key": "IntelectualPreference",
+     "value": 4
+    },
+    {
+     "key": "TradingPreference",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "Tutor",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_tutor",
+     "info": "bg_old_info_tutor"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "Intelectual",
+     "value": 15
+    }
+   ],
+   "creationPointCost": 15,
+   "goalPreferences": [
+    {
+     "key": "TrainingPreference",
+     "value": 5
+    },
+    {
+     "key": "TradingPreference",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "Bearbaiter",
+   "locKeys": [
+    {
+     "languageName": "English",
+     "name": "bg_old_name_bear_baiter",
+     "info": "bg_old_info_bear_baiter"
+    }
+   ],
+   "skillModifiers": [
+    {
+     "key": "AnimalHandling",
+     "value": 15
+    }
+   ],
+   "creationPointCost": 18,
+   "goalPreferences": [
+    {
+     "key": "AnimalPreference",
+     "value": 4
+    },
+    {
+     "key": "TailoringPreference",
+     "value": 4
+    }
+   ]
+  }
+ ]
+}
