@@ -6,7 +6,7 @@ This repository is for you, Foxy Voxel. You can use this code and these files fo
 
 This permission is only for the developers and publishers of Going Medieval. Nobody else receives any rights. The exact text is in LICENSE.txt.
 
-The repository may grow when something new is found. If you would like it closed, say so and it will be closed.
+The repository may grow when something new is found. It is your game: if you would like the repository closed to the public, with full access for your team, just say so and it will be done.
 
 ## Where to start
 
