@@ -1,4 +1,4 @@
-// Hour length (0.7.0, Adam 2026-12-21): the game has 52 game minutes in an hour (Settings/DateTimeSettings.json).
+// Hour length (0.7.0): the game has 52 game minutes in an hour (Settings/DateTimeSettings.json).
 // cfg [Time] MinutesInHour (default 60) is written into the loaded settings object.
 // v2: the first version patched the generic DynamicSettingsData<..>.Deserialize and crashed Mono at start.
 // Now: postfix on the NON-generic RepositoryManager.Initialize (all settings loaded) and RefreshRepositories (mods reload).

@@ -26,7 +26,7 @@ using UnityEngine.UI;
 
 namespace GmTweaks
 {
-    [BepInPlugin("pfadfinder.gmtweaks", "GM Tweaks", "0.7.0")]
+    [BepInPlugin("pfadfinder.gmtweaks", "GM Tweaks", "0.9.0")]
     public class Plugin : BaseUnityPlugin
     {
         internal static Plugin Instance;
@@ -46,7 +46,8 @@ namespace GmTweaks
         internal static ConfigEntry<bool> ProfileUpdates, MaterialWarmthOn, BattleKitOn, CapUnderHelmet, FastPaths, SortMaterials, PathCache, PathCorridor;
         internal static ConfigEntry<float> PathCacheSeconds, PrayThreshold;
         internal static ConfigEntry<int> PathThreads, MinutesInHour, FreezeMs;
-        internal static ConfigEntry<bool> PetHaulButton, PetHaulCheckboxOn;
+        internal static ConfigEntry<bool> PetHaulButton, PetHaulCheckboxOn, StabilityDigits, HoldGroundStandStill, DrawRank;
+        internal static ConfigEntry<int> RoofMaxWidth, RoofMaxLength;
         internal static string DataFile;
         internal static BepInEx.Logging.ManualLogSource Log;
 
@@ -85,6 +86,7 @@ namespace GmTweaks
             PathCacheSeconds = Config.Bind("FastAi", "PathCacheSeconds", 30f, "How long (real seconds) a cached path may be reused.");
             PathCorridor = Config.Bind("FastAi", "PathCorridor", true, "Search cells only along the region route first; full search if that fails.");
             PrayThreshold = Config.Bind("Faith", "PrayThreshold", 50f, "Start a prayer only when faith is at or below this (game: any). 0 = game behaviour.");
+            StabilityDigits = Config.Bind("Stability", "DigitsAtlas", true, "Stability view: own digit picture 0..6 when a mod raises max stability to 6 (game picture has 0..5, so 6 was drawn as a red 0).");
             ProfileUpdates = Config.Bind("Debug", "ProfileUpdates", false, "Time every Update of the game and log the 5 slowest in a frozen frame. Small cost. Off when not testing.");
             FreezeMs = Config.Bind("Debug", "FreezeMs", 250, "Log every frame longer than this (ms). 0 = off.");
             MinutesInHour = Config.Bind("Time", "MinutesInHour", 60, "Game minutes in one game hour (game: 52). 0 = keep game value. Restart needed.");
@@ -94,6 +96,10 @@ namespace GmTweaks
             MaxSteps = Config.Bind("FastAi", "MaxSteps", 16, "Max steps per settler per frame for the two same-frame options.");
             PetHaulCheckboxOn = Config.Bind("Animals", "PetHaulCheckbox", true, "Haul checkbox in the panel of a selected pet (copy of the Haul checkbox in Overview > Animals).");
             PetHaulButton = Config.Bind("Animals", "PetHaulButton", false, "Haul on/off button in the panel of a selected pet (same as the Haul checkbox in Overview > Animals).");
+            RoofMaxWidth = Config.Bind("Roof", "MaxWidth", 20, "Widest roof, support to support (game: 12, max 60). 0 = game value.");
+            RoofMaxLength = Config.Bind("Roof", "MaxLength", 41, "Longest roof in one drag (game: 21, max 100). 0 = game value.");
+            HoldGroundStandStill = Config.Bind("Combat", "HoldGroundStandStill", true, "Settlers on Hold Ground stand still and hit only what they can reach (game: melee steps out up to 3 cells).");
+            DrawRank = Config.Bind("Combat", "DrawRank", true, "Two or more drafted settlers selected: hold the right mouse button and pull a line, they stand along it (melee in front, ranged behind). Shift + right drag moves the camera as before.");
             DataFile = Path.Combine(Paths.ConfigPath, "gm_tweaks_data.txt");
             LoadData();
             var harmony = new Harmony("pfadfinder.gmtweaks"); harmony.PatchAll(typeof(Plugin).Assembly);
@@ -104,7 +110,7 @@ namespace GmTweaks
             go.hideFlags = HideFlags.HideAndDontSave;
             DontDestroyOnLoad(go);
             go.AddComponent<Runner>();
-            Log.LogInfo("GM Tweaks 0.7.0 loaded");
+            Log.LogInfo("GM Tweaks 0.9.0 loaded");
         }
 
         private void OnApplicationQuit() { GoalTrace.Close(); }

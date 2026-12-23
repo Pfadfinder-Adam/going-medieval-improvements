@@ -1,4 +1,4 @@
-// Frame profile (0.7.0, Adam 2026-12-21): which part of the game makes a frame long.
+// Frame profile (0.7.0): which part of the game makes a frame long.
 // When cfg [Debug] ProfileUpdates is on, every non-generic Update/LateUpdate/FixedUpdate of the game's own MonoBehaviours
 // (Assembly-CSharp) gets a timer. FreezeWatch writes the 5 slowest of a frozen frame into the log.
 using System;

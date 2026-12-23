@@ -1,4 +1,4 @@
-// Prayer threshold (0.7.0, Adam 2026-12-21): in the game a settler may start praying at any faith (prayer ends at 99),
+// Prayer threshold (0.7.0): in the game a settler may start praying at any faith (prayer ends at 99),
 // so they go to the shrine ~10 times a day for 1-2 points. Like food (only when Hungry), a prayer now starts only
 // when faith is at or below cfg [Faith] PrayThreshold (default 50). Forced orders and a prayer already running are not touched.
 using HarmonyLib;

@@ -19,6 +19,7 @@ namespace GmTweaks
         private void Update()
         {
             try { Plugin.Tick(); } catch (Exception e) { Plugin.Log.LogError(e); }
+            Formation.Tick();
             try { GroupBar.Tick(); } catch (Exception e) { Plugin.Log.LogError(e); }
         }
     }

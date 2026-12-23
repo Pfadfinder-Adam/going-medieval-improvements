@@ -1,5 +1,5 @@
 // Material sort (0.7.0): in a workshop's allowed-materials list the game shows materials in data-file order.
-// Now each group is sorted best first: by our warmth factor (Adam 2026-12-21), then by price multiplier
+// Now each group is sorted best first: by our warmth factor, then by price multiplier
 // (MaterialSettings.wealthPointsMultiplier, 0 = x1), then by name. cfg [Warmth] SortMaterials.
 using System;
 using System.Collections.Generic;

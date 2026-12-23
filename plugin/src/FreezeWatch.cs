@@ -1,4 +1,4 @@
-// Freeze watch (0.7.0, Adam 2026-12-21): finds the cause of freezes after loading a save.
+// Freeze watch (0.7.0): finds the cause of freezes after loading a save.
 // Every frame longer than cfg [Debug] FreezeMs (default 250) writes one log line: game time, frame length,
 // GC collections in that frame, managed memory, path results dispatched this frame and time spent dispatching them,
 // and the path queue length. Plus one summary line every 60 s of real time.

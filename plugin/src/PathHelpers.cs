@@ -1,4 +1,4 @@
-// Path helpers (0.7.0, Adam 2026-12-21 "все 4 пункта"), only for point-to-point paths (P2PPath: GoToTarget and most walking).
+// Path helpers (0.7.0), only for point-to-point paths (P2PPath: GoToTarget and most walking).
 // 1) Path cache (cfg [FastAi] PathCache): same start cell + same end cell + same traversal rules -> reuse a recent path,
 //    after a check that every step is still a connection and still walkable. Entries live PathCacheSeconds (real).
 // 2) Region corridor (cfg [FastAi] PathCorridor): the map is cut into regions. First find the region route (cheap A* on

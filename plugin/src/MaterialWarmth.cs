@@ -1,5 +1,5 @@
 // Material warmth (0.7.0): clothing warmth depends on the material it is made of.
-// Vanilla: warmth = item type x quality multiplier (all 1); material ignored (EquipmentRepository.cs ~137).
+// Vanilla: warmth = item type x quality multiplier (all 1); material ignored (EquipmentRepository).
 // Each garment exists per material (id "<quality>_<material>_<item>"), so we change the warmth of that variant once,
 // when the game builds it (Equipment.SetupEquipmentWithQuality). All UI (tooltips, inventory) reads this value.
 // Cold side (negative values): x factor (warmer material = more cold protection, more overheating).
