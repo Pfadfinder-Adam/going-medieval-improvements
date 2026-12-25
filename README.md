@@ -1,12 +1,6 @@
 # Going Medieval improvements (GM Tweaks plugin and data mods)
 
-## To the developers of Going Medieval
-
-This repository is for you, Foxy Voxel. You can use this code and these files for anything. You can copy them, change them, put them into the game, sell them, or treat them as your own, for any legal or other purpose. You do not need to give credit or ask. Nothing is wanted in return. The only goal is a better game.
-
-This permission is only for the developers and publishers of Going Medieval. Nobody else receives any rights. The exact text is in LICENSE.txt.
-
-The repository may grow when something new is found. It is your game: if you would like the repository closed to the public, with full access for your team, just say so and it will be done.
+Bug fixes, speed-ups and small features for the game Going Medieval, with an explanation of each one. Players, modders and the developers of the game, Foxy Voxel, are all welcome to use them. The only goal is a better game.
 
 ## Where to start
 
@@ -21,7 +15,7 @@ The repository may grow when something new is found. It is your game: if you wou
 
 Every page has the same order: what the player sees, what causes it in the game (class and method names), what the plugin does, and what is not checked.
 
-This repository holds only the author's own code, findings in plain words, and small data mods. It holds no source code of the game.
+This repository holds the author's own code, findings in plain words, and small data mods. It holds no source code of the game.
 
 ## What is inside
 
@@ -68,3 +62,7 @@ All code was written by Claude, an AI assistant. The author found the problems i
 ## How to install
 
 Install BepInEx 5.4.23 (x64) into the game folder, put GmTweaks.dll into BepInEx/plugins, and copy the folders from `mods` into Documents/Foxy Voxel/Going Medieval/Mods. Remove the DLL to go back to the normal game. GM Shared Traits is needed to load saves made with crossed traits. Details are in [docs/how-it-was-made.md](docs/how-it-was-made.md).
+
+## License
+
+MIT, see [LICENSE.txt](LICENSE.txt). It covers only the author's own work: `Preview.png` in each mod and the backstory and background lists in `mods/GM Shared Traits/Data/Models` come from Going Medieval, belong to Foxy Voxel and are not under the MIT license.
